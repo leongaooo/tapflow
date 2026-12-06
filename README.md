@@ -42,11 +42,25 @@
 
 ## 安装
 
-从 [Releases](../../releases) 下载最新的 `app-debug.apk`，传到手机上安装。
+从 [Releases](../../releases) 下载最新的 APK，传到手机上安装。
 
 > 首次安装需要在系统里允许「安装未知来源应用」。
 
 要求：Android 11（API 30）及以上。
+
+### 从源码构建
+
+需要 JDK 17 和 Android SDK。`local.properties` 里的 SDK 路径是本机的，不在仓库里，需要自己生成。
+
+```bash
+git clone git@github.com:leongaooo/tapflow.git
+cd tapflow
+echo "sdk.dir=$HOME/Library/Android/sdk" > local.properties
+./gradlew assembleDebug
+# 产物：app/build/outputs/apk/debug/app-debug.apk
+```
+
+没有依赖任何私有仓库或闭源组件，克隆下来就能构建。
 
 ## 使用
 
