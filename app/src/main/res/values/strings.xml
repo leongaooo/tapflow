@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">循迹</string>
+    <string name="acc_label">循迹自动点击</string>
+    <string name="acc_desc">用于在屏幕指定位置注入点击和滑动手势，执行你录制的动作序列。</string>
+</resources>
